@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.8](https://github.com/rabinage/entsoe-api-node/compare/v1.3.7...v1.3.8) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency undici to v8.14.0 ([#620](https://github.com/rabinage/entsoe-api-node/issues/620)) ([f799129](https://github.com/rabinage/entsoe-api-node/commit/f799129ab40fb168dbc29f001e26117e44cb66a7))
+
 ## [1.3.7](https://github.com/rabinage/entsoe-api-node/compare/v1.3.6...v1.3.7) (2026-11-01)
 
 
